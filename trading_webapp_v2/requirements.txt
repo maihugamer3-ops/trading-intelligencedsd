@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+websockets
+pandas
+numpy
+requests
+yfinance
+aiofiles
+python-multipart
